@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+pytesseract
+pdf2image
+pdfplumber
+openai
+requests
+streamlit
