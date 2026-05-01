@@ -3,7 +3,7 @@ import os
 import requests
 import streamlit as st
 
-BACKEND_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8003")
+BACKEND_URL = os.getenv("BACKEND_URL", "https://med-ai-44vp.onrender.com/")
 
 
 st.set_page_config(
